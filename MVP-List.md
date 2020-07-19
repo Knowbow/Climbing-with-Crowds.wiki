@@ -1,6 +1,4 @@
-# MVP list
-
-Climbing with Crowds is a Tea With Strangers clone that is a social app that allows people to schedule rock climbing sessions to climb with together!
+## Climbing with Crowds is a Tea With Strangers clone that is a social app that allows people to schedule rock climbing sessions to climb with together!
 
 1. Hosting on Heroku (07/27/2020 1 Day)
 
