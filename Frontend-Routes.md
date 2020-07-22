@@ -5,7 +5,7 @@ Our components will be organized as follows:
        - Nav Bar
        - Main Components
        - Footer Bar
-       
+
 Main components organized as follows:
 - /
     - Home Page
@@ -19,6 +19,7 @@ Main components organized as follows:
         - EventIndexItem
 - /events
     - EventIndex
+        - EventIndexItem
 - /events/:Id
     - EventShow
     - EventDetails
