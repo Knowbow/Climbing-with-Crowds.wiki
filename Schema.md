@@ -12,7 +12,7 @@
 | :-----------: | :-----------: | :-----------: |
 | id      | integer       | not null, primary key       |
 | event_id   | integer        | not null, indexed, unique       |
-| location_id   | integer        | not null, indexed       |
+| location_id   | integer        | not null, indexed, foreign key       |
 | host_id   | integer        | foreign key     |
 | date   | datetime        | not null     |
 | time   | datetime        | not null       |
@@ -30,4 +30,4 @@
 | :-----------: | :-----------: | :-----------: |
 | id      | integer       | not null, primary key       |
 | event_id   | integer        | not null, foreign key     |
-| user_id   | integer        | not null, foreign key      |
+| user_id   | integer        | not null, foreign key, indexed      |
