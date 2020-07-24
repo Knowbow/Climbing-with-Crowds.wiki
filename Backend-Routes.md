@@ -1,20 +1,21 @@
-# Users
-- Post /signup - sign up new users
+# Html
+- GET /StaticPagesControll#root
+# API Endpoints
 
-# Session 
-- POST /session - login user
-- Delete /session - logout user
+## users
+- Post /api/users - sign up new users
+- GET /api/users/:id return the user profile
 
-# Event
-- GET /event - return event information
-- POST /event - create event
-- PATCH /event - update event information
-- DELETE /event - delete event
+## session 
+- POST /api/session - login user
+- Delete /api/session - logout user
 
-# Location
-- GET /location - return events at the location
+## event
+- GET /api/event/:id - return event information
+- POST /api/event - create event
+- PATCH /api/event/:id - update event information
+- DELETE /api/event/:id - delete event
 
-# Event Participants
-- GET /event/participants - return user names of an event
-- PATCH /event/participants - update user participation
-- DELETE /event/participants - delete user participation
+## location
+- GET /location/:id - return events at the location
+
