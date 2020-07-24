@@ -20,10 +20,11 @@ Main components organized as follows:
 - /events
     - EventIndex
         - EventIndexItem
-- /events/:Id
+- /events/:id
     - EventShow
     - EventDetails
     - ParticipantContainer
     - HostComponent
 - /events/new
     - EventCreate
+        - EventCreateForm
