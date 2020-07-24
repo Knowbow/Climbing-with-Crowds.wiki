@@ -15,15 +15,15 @@
          events: { \
            3: { \
                id: 3, \
-               event_id: 1, \
-               location_id: 1, \
-               host_id: 1 \
+               eventId: 1, \
+               locationId: 1, \
+               hostId: 1 \
                }\
            4: { \
                id: 4, \
-               event_id: 2, \
-               location_id: 2, \
-               host_id: 2 \
+               eventId: 2, \
+               locationId: 2, \
+               hostId: 2 \
                }\
           }\
          locations: { \
@@ -46,7 +46,9 @@
     }\
     errors: { \
            login: "Wrong username/password" { \
+           event: "Event page information can't be blank!" { \
     }\
-    session: { currentUserId: 1 }\
+    session: { \
+           currentUserId: 1  \
     }\
 }
