@@ -1,6 +1,6 @@
 Our components will be organized as follows:
 
-- Root
+- `Root`
     - App
        - Nav Bar
        - Main Components
